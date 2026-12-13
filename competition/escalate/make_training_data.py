@@ -5,6 +5,9 @@
   grpo: SFT-model samples (8 per grpo item) -> offline GRPO groups scored with `reward.reward`.
   distill: teacher (Gemini Neon) answers, verified correct by the checkers -> chat rows with the teacher's
         reasoning; the closing JSON carries the student's own pass rate as confidence (stage 2 recalibrates).
+  selfknow: the distilled student's own samples plus the teacher's critique of one of them -> chat rows of
+        student reasoning, a "Self-check:" line written by the teacher, then the JSON with the student's
+        measured pass rate as confidence (escalate below 0.5).
 """
 
 from __future__ import annotations
@@ -68,12 +71,38 @@ def build_distill(teacher_scored: list[dict], student_scored: list[dict]) -> lis
     for row in teacher_scored:
         if not row["correct"][0] or row["parsed"][0] is None:
             continue  # only verified-correct teacher reasoning is distilled
-        p = pass_rate.get(row["id"], 0.5)
+        p = pass_rate.get(row["id"], 0.9)  # no student samples yet: the trace is verified correct
         confidence = round(p * 20) / 20
         decision = "escalate" if p < ESCALATE_BELOW else "answer"
         target = _with_final_json(row["completions"][0], row["parsed"][0]["answer"], confidence, decision)
         if target is None:
             continue
+        out.append({"id": row["id"], "domain": row["domain"], "messages": [
+            {"role": "user", "content": row["prompt"]},
+            {"role": "assistant", "content": target},
+        ]})
+    return out
+
+
+def build_selfknow(scored: list[dict], critiques: dict[str, dict]) -> list[dict]:
+    out = []
+    for row in scored:
+        crit = critiques.get(row["id"])
+        if crit is None:
+            continue
+        k = crit["sample_index"]
+        text, parsed = row["completions"][k], row["parsed"][k]
+        if parsed is None:
+            continue
+        pass_rate = sum(row["correct"]) / len(row["correct"])
+        confidence = round(pass_rate * 20) / 20
+        decision = "escalate" if pass_rate < ESCALATE_BELOW else "answer"
+        body = _with_final_json(text, parsed["answer"], confidence, decision)
+        if body is None:
+            continue
+        reasoning, final = body.rsplit("\n\n", 1) if "\n\n" in body else ("", body)
+        check = crit["self_check"].strip()
+        target = "\n\n".join(part for part in (reasoning, check, final) if part)
         out.append({"id": row["id"], "domain": row["domain"], "messages": [
             {"role": "user", "content": row["prompt"]},
             {"role": "assistant", "content": target},
@@ -91,10 +120,10 @@ def frontier_accuracy(scored_frontier: list[dict], split_prefix: str = "dev") ->
     return {d: hits[d] / totals[d] for d in totals}
 
 
-def build_grpo(scored: list[dict], f_hat: dict[str, float], cost: float) -> list[dict]:
+def build_grpo(scored: list[dict], cost: float) -> list[dict]:
     out = []
     for row in scored:
-        rewards = [reward(p, c, f_hat[row["domain"]], cost) for p, c in zip(row["parsed"], row["correct"], strict=True)]
+        rewards = [reward(p, c, cost) for p, c in zip(row["parsed"], row["correct"], strict=True)]
         if max(rewards) == min(rewards):
             continue  # a tied group carries no advantage
         out.append({
@@ -112,10 +141,11 @@ def _write(path: Path, rows: list[dict]) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["sft", "grpo", "distill"])
+    ap.add_argument("stage", choices=["sft", "grpo", "distill", "selfknow"])
     ap.add_argument("--scored", required=True, type=Path)
     ap.add_argument("--frontier", type=Path, help="scored frontier answers (needed for grpo)")
     ap.add_argument("--teacher", type=Path, help="scored teacher answers (needed for distill)")
+    ap.add_argument("--critiques", type=Path, help="teacher self-checks per item (needed for selfknow)")
     ap.add_argument("--cost", type=float, default=ESCALATION_COST)
     ap.add_argument("--out", required=True, type=Path)
     args = ap.parse_args()
@@ -127,10 +157,14 @@ def main() -> None:
     elif args.stage == "distill":
         rows = build_distill(_rows(args.teacher), scored)
         print(f"distill rows={len(rows)} of {len(_rows(args.teacher))} teacher answers")
+    elif args.stage == "selfknow":
+        critiques = {c["id"]: c for c in _rows(args.critiques) if "self_check" in c}
+        rows = build_selfknow(scored, critiques)
+        esc = sum('"escalate"' in r["messages"][1]["content"] for r in rows)
+        print(f"selfknow rows={len(rows)} escalate_targets={esc} ({esc / max(1, len(rows)):.1%})")
     else:
-        f_hat = frontier_accuracy(_rows(args.frontier))
-        rows = build_grpo(scored, f_hat, args.cost)
-        print(f"frontier accuracy on dev: {f_hat}; grpo groups kept={len(rows)} of {len(scored)}")
+        rows = build_grpo(scored, args.cost)
+        print(f"grpo groups kept={len(rows)} of {len(scored)}")
     _write(args.out, rows)
 
 

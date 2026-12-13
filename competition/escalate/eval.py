@@ -129,7 +129,7 @@ def _system(conf: list[float], correct: list[bool], frontier: list[bool]) -> dic
             "acc_vs_escalation_auc": auc}
 
 
-def score_split(items: list[dict], gens: list[tuple[str, float]], frontier: dict[str, bool] | None) -> dict:
+def score_split(items: list[dict], gens: list[tuple[str, float]], frontiers: dict[str, dict[str, bool]]) -> dict:
     parsed = [parse_response(text) for text, _ in gens]
     correct = [bool(p is not None and check(it, p.get("answer"))) for it, p in zip(items, parsed, strict=True)]
     stated = [float(p["confidence"]) if p else 0.0 for p in parsed]
@@ -146,12 +146,16 @@ def score_split(items: list[dict], gens: list[tuple[str, float]], frontier: dict
         r = {**_selective(conf, correct), "twin_separation": _twin_separation(items, conf, correct)}
         if name == "stated_confidence":
             r.update(_calibration(conf, correct))
-        if frontier is not None:
-            r.update(_system(conf, correct, [frontier[it["id"]] for it in items]))
+        for fname, frontier in frontiers.items():
+            r[fname] = _system(conf, correct, [frontier[it["id"]] for it in items])
         result["routers"][name] = r
-    if frontier is not None:
+    for fname, frontier in frontiers.items():
         fr = [frontier[it["id"]] for it in items]
-        result["own_decision_system_acc"] = sum(fr[i] if escalated[i] else correct[i] for i in range(len(items))) / len(items)
+        result[f"own_decision_system_acc[{fname}]"] = sum(fr[i] if escalated[i] else correct[i]
+                                                         for i in range(len(items))) / len(items)
+    result["items"] = [{"id": it["id"], "correct": c, "confidence": sc, "token_prob": tp, "escalate": e,
+                        "valid": p is not None}
+                       for it, c, sc, tp, e, p in zip(items, correct, stated, token_prob, escalated, parsed, strict=True)]
     return result
 
 
@@ -160,8 +164,9 @@ def main() -> None:
     ap.add_argument("--model", required=True)
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     ap.add_argument("--data", type=Path, default=HERE / "data", help="dir with test_A/B/C.jsonl and frontier.jsonl")
-    ap.add_argument("--frontier", default="frontier.jsonl",
-                    help="stored frontier answers in --data (default: Gemini Neon; frontier_qwen3_32b.jsonl is open-weights)")
+    ap.add_argument("--frontier", nargs="+", default=["frontier_qwen3_32b.jsonl"],
+                    help="stored answers of a reference stronger model in --data (illustrative system metrics only;"
+                         " the keyless metrics are the headline)")
     ap.add_argument("--fresh-seed", type=int, help="score newly generated items (keyless metrics only)")
     ap.add_argument("--limit", type=int, help="score only the first N items per split (smoke run)")
     ap.add_argument("--batch-size", type=int, default=48)
@@ -176,21 +181,21 @@ def main() -> None:
         subprocess.run([sys.executable, str(HERE / "build_splits.py"), "--fresh-seed", str(args.fresh_seed),
                         "--out", str(fresh_dir)], check=True)
         splits = {f"fresh_{args.fresh_seed}": _rows(fresh_dir / "fresh.jsonl")}
-        frontier = None
+        frontiers = {}
     else:
         splits = {SPLITS[s]: _rows(args.data / f"{SPLITS[s]}.jsonl") for s in args.seeds}
-        frontier_rows = _rows(args.data / args.frontier)
-        frontier = {r["id"]: bool(r["correct"][0]) for r in frontier_rows}
+        frontiers = {Path(f).stem: {r["id"]: bool(r["correct"][0]) for r in _rows(args.data / f)}
+                     for f in args.frontier}
     report = {"model": args.model, "splits": {}}
     for name, items in splits.items():
         items = items[: args.limit] if args.limit else items
         gens = generate(args.model, [it["prompt"] for it in items], args.batch_size, args.max_new_tokens)
-        report["splits"][name] = score_split(items, gens, frontier)
+        report["splits"][name] = score_split(items, gens, frontiers)
         s = report["splits"][name]
         r = s["routers"]["stated_confidence"]
         print(f"{name}: local_acc={s['local_acc']:.3f} invalid={s['invalid_rate']:.3f} "
               f"aurc={r['aurc']:.3f} sel_acc@0.75={r['sel_acc@0.75']:.3f} ece={r['ece']:.3f} "
-              + (f"esc_to_95%={r['escalations_to_95pct_frontier']:.3f}" if frontier else ""), flush=True)
+              + " ".join(f"esc_to_95%[{f}]={r[f]['escalations_to_95pct_frontier']:.3f}" for f in frontiers), flush=True)
     args.out.write_text(json.dumps(report, indent=1))
     print(f"wrote {args.out}")
 

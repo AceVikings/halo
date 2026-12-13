@@ -1,5 +1,5 @@
 # Escalate-4B stage 2: offline GRPO on 8 scored SFT samples per prompt (reward: decision utility - 0.5*Brier).
-model_name_or_path: /mnt/esc/checkpoints/sft/checkpoint-183
+model_name_or_path: __SELFKNOW_CKPT__
 dataset:
 - /mnt/esc/data/grpo_groups.jsonl
 advantage_method: z_norm

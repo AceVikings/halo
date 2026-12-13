@@ -67,6 +67,26 @@ def _write_jsonl(path: Path, rows: list[dict]) -> None:
             f.write(json.dumps(row) + "\n")
 
 
+def _vllm_view(ckpt: Path) -> str:
+    """A symlinked view of a Halo checkpoint whose config vLLM's transformers 4.x reads correctly.
+
+    Halo saves with transformers 5, which keeps RoPE under `rope_parameters`; transformers 4 only reads the
+    top-level `rope_theta` and would silently fall back to its default, corrupting every generation.
+    """
+    view = Path("/tmp/vllm-view") / ckpt.name
+    view.mkdir(parents=True, exist_ok=True)
+    for f in ckpt.iterdir():
+        if f.name != "config.json" and not (view / f.name).exists():
+            (view / f.name).symlink_to(f)
+    cfg = json.loads((ckpt / "config.json").read_text())
+    rope = cfg.get("rope_parameters") or {}
+    if "rope_theta" not in cfg and "rope_theta" in rope:
+        cfg["rope_theta"] = rope["rope_theta"]
+        cfg["rope_scaling"] = None if rope.get("rope_type", "default") == "default" else rope
+    (view / "config.json").write_text(json.dumps(cfg))
+    return str(view)
+
+
 @app.function(image=score_image, volumes={ROOT: volume}, timeout=1800)
 def put_files(files: dict[str, str]) -> list[str]:
     """Write small text files (data, configs) onto the volume."""
@@ -99,6 +119,8 @@ def vllm_sample(
     from vllm import LLM, SamplingParams  # noqa: PLC0415
 
     model_path = str(ROOT / model) if model.startswith("checkpoints/") else model
+    if model.startswith("checkpoints/"):
+        model_path = _vllm_view(Path(model_path))
     items = _read_jsonl(ROOT / src)
     # Halo saves the tokenizer config with transformers 5; the checkpoint's tokenizer is the base model's own.
     tokenizer = BASE_MODEL if model.startswith("checkpoints/") else None
