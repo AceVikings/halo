@@ -1,0 +1,21 @@
+# Smoke test: Halo SFT plumbing on Modal (3 steps on 64 toy rows).
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+dataset:
+- /mnt/esc/data/smoke_sft.jsonl
+conversation_field: messages
+assistant_message_template: "<|im_start|>assistant\n"
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 1
+max_steps: 3
+learning_rate: 1.0e-05
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+max_length: 1024
+packing: false
+output_dir: /mnt/esc/checkpoints/sft-smoke
+save_strategy: steps
+save_steps: 3
+save_only_model: true
+logging_steps: 1
+report_to: none
