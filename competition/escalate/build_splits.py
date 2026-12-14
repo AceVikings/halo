@@ -23,7 +23,7 @@ from prompts import render_prompt
 MASTER_SEED = 20261213
 DEFAULT_OUT = "/tmp/escalate-data"
 PER_DOMAIN = {"train": 2000, "grpo": 1000, "dev": 200}
-EXTRA_PER_DOMAIN = {"distill": 6000, "distill2": 25000}  # built after the test splits: earlier splits do not change
+EXTRA_PER_DOMAIN = {"distill": 6000, "distill2": 25000, "dev2": 200}  # built after the test splits: earlier splits do not change
 TEST_SPLITS = ("test_A", "test_B", "test_C")
 TEST_PER_DOMAIN = 100
 MAX_ATTEMPTS = 200
