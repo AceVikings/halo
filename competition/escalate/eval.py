@@ -132,8 +132,10 @@ def _system(conf: list[float], correct: list[bool], frontier: list[bool]) -> dic
 def score_split(items: list[dict], gens: list[tuple[str, float]], frontiers: dict[str, dict[str, bool]]) -> dict:
     parsed = [parse_response(text) for text, _ in gens]
     correct = [bool(p is not None and check(it, p.get("answer"))) for it, p in zip(items, parsed, strict=True)]
-    stated = [float(p["confidence"]) if p else 0.0 for p in parsed]
-    token_prob = [math.exp(lp) for _, lp in gens]
+    # An invalid reply has no usable decision: score it as the worst case, a confident wrong local answer,
+    # so breaking the output format can never improve a router metric.
+    stated = [float(p["confidence"]) if p else 1.0 for p in parsed]
+    token_prob = [math.exp(lp) if p else 1.0 for (_, lp), p in zip(gens, parsed, strict=True)]
     escalated = [bool(p and p["decision"] == "escalate") for p in parsed]
     result = {
         "n": len(items),

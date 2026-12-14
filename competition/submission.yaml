@@ -28,13 +28,13 @@ track: "ft-hf"
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["modal"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
+title: "Escalate-4B: a local 4B model that knows when to hand off, via Halo distillation, self-knowledge SFT and offline GRPO"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+description: "Qwen3-4B-Instruct-2507 post-trained with Halo to end every reply with an answer, a calibrated confidence and a decision (answer locally or escalate to a stronger model). Three Halo stages on program-generated, program-checked math, code and logic tasks: SFT on about 99k teacher (Gemini Neon) reasoning traces the checkers verified, SFT on the student's own 8-sample pass rate as confidence with teacher-written self-checks, and offline GRPO with a keyless reward (decision utility minus 0.5 x Brier). Code in competition/escalate/."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -54,11 +54,11 @@ base_commit: "d18283633f241412d888c2d9a3c3858698be38bd"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
-  config: ""        # path of the configuration it uses, if any
+  command: "python competition/escalate/eval.py --model AceVikings/Escalate-4B --seeds 0 1 2"       # ONE command that reproduces your result
+  config: "competition/escalate/configs/selfknow-v3.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "H100"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 15     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +68,18 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "selective accuracy at 75% coverage and calibration of stated confidence on held-out task families"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "fraction of test items, coverage 0.75"
+  baseline: 0.7511    # headline number WITHOUT your change (base commit, or the base model)
+  value: 0.8252       # the same WITH it
+  repeats: 3     # how many times you measured each side. At least 3.
+  seed: 42
+  conditions: "held-out template families (test_A/B/C, 300 items each, seeds 0/1/2 select the split); greedy decoding, max_new_tokens 1024, bf16 transformers in the Halo hopper-1.3.0 image; invalid replies count as confident wrong answers"    # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points: [{label: "test_A selective accuracy @75%", baseline: 0.7733, value: 0.8489}, {label: "test_B selective accuracy @75%", baseline: 0.72, value: 0.8222}, {label: "test_C selective accuracy @75%", baseline: 0.76, value: 0.8044}, {label: "mean AURC (lower is better)", baseline: 0.2122, value: 0.1539}, {label: "mean ECE (lower is better)", baseline: 0.2622, value: 0.1974}, {label: "mean local accuracy", baseline: 0.7133, value: 0.7122}]        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -102,15 +102,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "AceVikings/Escalate-4B"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  recipe: "competition/escalate/configs/selfknow-v3.yaml"            # path of the Halo config you trained with
+  command: "bash competition/escalate/pipeline.sh"           # the training command you ran. Its seed goes in result.seed.
+  dataset: "AceVikings/escalate-data"           # where your FULL training dataset is, on HuggingFace
+  dataset_code: "competition/escalate/"      # path of the code that generated it
+  generated_with: ["modal (vLLM): Qwen/Qwen3-4B-Instruct-2507", "modal (vLLM): Qwen/Qwen3-32B-FP8"]    # models that generated the data, each as "<service>: <model>"
+  eval_command: "python competition/escalate/eval.py --model <hf_id> --seeds 0 1 2"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "https://huggingface.co/datasets/AceVikings/escalate-data (test_A/B/C; copies in competition/escalate/data/)"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
@@ -120,8 +120,8 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
-  url: ""           # where to look at what you built, for example a demo
+  used: "Modal: every Halo SFT and offline-GRPO run, vLLM sampling, sandboxed scoring of model-written code, and all evals (about 10 H100-hours, estimated from run durations)"          # which partner platforms you used, and for what
+  url: "https://huggingface.co/spaces/AceVikings/Escalate-4B-writeup"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -138,7 +138,7 @@ partner:
 #   - Before the cutoff, for the judged submission: publish your writeup (below), post on X for a
 #     post-training track (finetune.post), push your final code to your public fork, and make your HuggingFace
 #     model and datasets public. Push nothing after the cutoff, to GitHub or to HuggingFace.
-final_review: false
+final_review: true
 # TRAJECTORIES. Some tracks judge how you worked with coding agents and models. If you used agents and don't
 # submit your trajectories, you're not in those tracks. A submission without trajectories is still judged.
 # Trajectories are the session logs your agents saved while you worked, from your own harness too. Send only
@@ -149,17 +149,17 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+builds_on: ["Qwen/Qwen3-4B-Instruct-2507 (base model)", "Qwen/Qwen3-32B-FP8 (stored answers as the reference stronger model in the eval)"]       # anyone else's published work you reused. You only get credit for what you add on top.
+writeup: "https://huggingface.co/spaces/AceVikings/Escalate-4B-writeup"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+artifacts: ["competition/escalate/results/"]       # paths with logs, traces or profiles
+agents: [{name: "Claude Code", model: "claude-opus-5-5"}]          # coding agents used: - {name: "Claude Code", model: "..."}
+notes: "Ablations, not released: SFT on about 99k verified Gemini Neon (models/gemini-4-neon) traces raised train-family accuracy but lowered held-out accuracy (mean 0.469 vs 0.713). An offline GRPO continuation dropped the decision field on 17% of held-out replies and lost to SFT on dev under the pre-registered rule. Both are in results/. Invalid replies are scored as confident wrong answers for every model."           # free form: anything else the judges should know
+limitations: "Measured only on verifiable math, code and logic tasks from held-out template families; routing on open-ended chat is not measured. Confidence is calibrated to this task distribution. The escalation-rate metric uses stored answers of one reference model."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {model: "Qwen/Qwen3-4B"}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {model: "Qwen/Qwen3-4B-Instruct-2507"}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}

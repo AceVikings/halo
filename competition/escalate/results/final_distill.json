@@ -1,0 +1,7316 @@
+{
+ "model": "/mnt/esc/checkpoints/distill_big/checkpoint-3023",
+ "splits": {
+  "test_A": {
+   "n": 300,
+   "local_acc": 0.49,
+   "invalid_rate": 0.006666666666666667,
+   "own_escalation_rate": 0.0,
+   "routers": {
+    "stated_confidence": {
+     "sel_acc@0.50": 0.52,
+     "sel_acc@0.75": 0.48444444444444446,
+     "sel_acc@0.90": 0.5111111111111111,
+     "aurc": 0.5238284645622313,
+     "twin_separation": 0.0,
+     "ece": 0.4106666666666666,
+     "brier": 0.4192666666666667,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.9,
+      "escalations_to_95pct_frontier": 0.9366666666666666,
+      "acc_vs_escalation_auc": 0.6884055555555536
+     }
+    },
+    "token_prob": {
+     "sel_acc@0.50": 0.6,
+     "sel_acc@0.75": 0.5511111111111111,
+     "sel_acc@0.90": 0.5074074074074074,
+     "aurc": 0.43677334348977126,
+     "twin_separation": 0.7301587301587301,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.9,
+      "escalations_to_95pct_frontier": 0.85,
+      "acc_vs_escalation_auc": 0.713561111111109
+     }
+    }
+   },
+   "own_decision_system_acc[frontier_qwen3_32b]": 0.49,
+   "items": [
+    {
+     "id": "test_A-00000",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9508044844887081,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00001",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8568102895444297,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00002",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9054462903105367,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00003",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.815720764787479,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00004",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8055323428687305,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00005",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8905448254971139,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00006",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8339486872952986,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00007",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7992770154360364,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00008",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9352133718372755,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00009",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9000267891791704,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00010",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9193111792772642,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00011",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9084090086908526,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00012",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.844184999018712,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00013",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8477054638759931,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00014",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8819025678225029,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00015",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9245668696960259,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00016",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9477453400141052,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00017",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.867143440910328,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00018",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8704808919897465,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00019",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9153655452592931,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00020",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.867237630432122,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00021",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8213415526346329,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00022",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_A-00023",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.744609106639259,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00024",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9264850060605087,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00025",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8342331604891973,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00026",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9342598645367465,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00027",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.941475652812985,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00028",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9119177292862576,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00029",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9173662695988255,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00030",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8168959352147637,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00031",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8272595427705627,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00032",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9386763669335842,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00033",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8806585244705774,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00034",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.884084535843428,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00035",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8643261777617166,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00036",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8751671445391976,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00037",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9139177609356576,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00038",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8580122313791018,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00039",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8696010999104898,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00040",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9156493696509532,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00041",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9416392846894095,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00042",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9642617943549784,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00043",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8499200527199519,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00044",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9357025335928472,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00045",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.779822486947222,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00046",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8488982511415941,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00047",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9339427157068845,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00048",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.905603967154315,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00049",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9151415423354013,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00050",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7983033701231099,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00051",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9294371340178367,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00052",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7972958622224363,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00053",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.84038450614335,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00054",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9007127507739411,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00055",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7705864061953052,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00056",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8922640585670443,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00057",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8340953364728927,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00058",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.910564999992886,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00059",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7975648732717698,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00060",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8838573089257942,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00061",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9135860283937217,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00062",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9510759378062043,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00063",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8154809295996485,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00064",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9054293712484026,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00065",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9177243521225655,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00066",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7822444513211321,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00067",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8663030887587102,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00068",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8877111233768266,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00069",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8945856565920146,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00070",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7905532267825699,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00071",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.923198760949327,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00072",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8859261251644148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00073",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9193419884038628,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00074",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8527343233957959,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00075",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9506007620859288,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00076",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9477558613395369,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00077",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9052619516415603,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00078",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7759156046361804,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00079",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8986770485467774,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00080",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8190858609589237,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00081",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9496009661911103,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00082",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8195154913790478,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00083",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8191740858384567,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00084",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8476305353751843,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00085",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8466341692916542,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00086",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8953908862215896,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00087",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8175069530819821,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00088",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8827721205993523,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00089",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9020479671326675,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00090",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8584660149224694,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00091",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.81877773433579,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00092",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.921861811949999,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00093",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9107677695167149,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00094",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9567452644279972,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00095",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8581759254085266,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00096",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.780193563646508,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00097",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8772582472903148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00098",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9153907318834144,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00099",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8084365950493324,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00100",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9405399575571968,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00101",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9195144372010979,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00102",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.881866495493234,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00103",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8997616236437215,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00104",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8773597716099603,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00105",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9143786705164254,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00106",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8846266954517569,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00107",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9045840502558481,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00108",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8273118114435917,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00109",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.779251095766319,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00110",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9132458156996791,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00111",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.922611212188824,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00112",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8172937506102848,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00113",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8835436761952412,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00114",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9252625383030941,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00115",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8812382589512425,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00116",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8003903654145623,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00117",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9121664147915256,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00118",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9378747297077465,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00119",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9153611395468139,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00120",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8613148335664006,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00121",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8533306681336372,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00122",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8937697839470985,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00123",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9048477111145876,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00124",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8828723622823668,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00125",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8962808502744488,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00126",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9305222532901566,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00127",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8218989807756932,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00128",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.951146999550026,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00129",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8727304012975311,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00130",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7793850603842649,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00131",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9372970030347614,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00132",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9140244471796015,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00133",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.935119442529184,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00134",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8953798988523094,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00135",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9340362623707845,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00136",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8984649883569539,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00137",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8885414447950393,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00138",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8114712726879963,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00139",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9081375236406753,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00140",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8096605803084862,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00141",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8272784281459084,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00142",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8861047175268777,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00143",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8723832839670912,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00144",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9195242135108063,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00145",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9027078126910822,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00146",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8423138992382113,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00147",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8866751153094953,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00148",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.923699628113577,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00149",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8345129058454949,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00150",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9594688289846367,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00151",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.878698490788701,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00152",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.856677007543519,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00153",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8835377976731574,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00154",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9224432821696179,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00155",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9100108692962653,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00156",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9389296633787574,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00157",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8296987750586627,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00158",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9611418716432605,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00159",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_A-00160",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9158709447841619,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00161",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9350932880908139,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00162",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9107703209617893,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00163",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9467476021018265,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00164",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8814936243117588,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00165",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9216056010796941,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00166",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.843531793059061,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00167",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8189295622063415,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00168",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7902106279341533,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00169",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9010341093475795,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00170",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8829143698257709,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00171",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7858965740306028,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00172",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8735652597064535,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00173",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8688602790514817,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00174",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8350568126337093,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00175",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9111778363814023,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00176",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9375718333959053,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00177",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.885672365983218,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00178",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9152736844046567,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00179",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9104589006936396,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00180",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8187749281706286,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00181",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8690712376226966,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00182",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.898377802119799,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00183",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.91124772300882,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00184",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8207933331235155,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00185",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.823026267370526,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00186",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.780195993440413,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00187",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9346695613478284,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00188",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8774317713164482,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00189",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8875361682213229,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00190",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8362480638016093,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00191",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9210758589615913,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00192",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8672111131540053,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00193",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8351262118916257,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00194",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8897661816351272,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00195",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.906424915671399,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00196",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8349415830336544,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00197",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.771979082614959,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00198",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8814810013994169,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00199",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8681924951010238,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00200",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8700502387667851,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00201",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.891518643576241,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00202",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9358187003884905,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00203",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8824969946362003,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00204",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8630557161360396,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00205",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8563106654950433,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00206",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9028238316989856,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00207",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9027490892391594,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00208",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8173252816810095,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00209",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8262734060569606,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00210",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8553944759018568,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00211",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.802147180113817,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00212",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8972482056901562,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00213",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9005522084049247,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00214",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9139646299844837,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00215",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9116277599963812,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00216",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8873521768122284,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00217",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9677180448010411,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00218",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8934943525889738,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00219",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8790699569448657,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00220",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8186604448326658,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00221",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8849800031017796,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00222",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8794640943008771,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00223",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8499010177451622,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00224",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7958302733559123,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00225",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8347349038905528,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00226",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8344924501735697,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00227",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7489894782498137,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00228",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8225221119672282,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00229",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8622893116876409,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00230",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.867899649093589,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00231",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.827401884032566,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00232",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8977279506656908,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00233",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9211417486600194,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00234",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8997747496751013,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00235",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8755045282336031,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00236",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8499598211088405,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00237",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8452404356318711,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00238",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8091928634276395,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00239",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9023745016024916,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00240",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8899448651554625,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00241",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7764447947515299,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00242",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7368527512233692,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00243",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8683944534113085,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00244",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9536690593797529,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00245",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8771448012927977,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00246",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9230242939068914,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00247",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9354652041112157,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00248",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7463686493208588,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00249",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8914668016861877,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00250",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8524322108480404,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00251",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9050121614174174,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00252",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9411935001473678,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00253",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9256607376286556,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00254",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8237987863674427,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00255",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.920841169071114,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00256",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.865750169613876,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00257",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8510286407512021,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00258",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8361783719569539,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00259",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8907343965224205,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00260",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9687621306216228,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00261",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8296038042780477,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00262",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9113207451205645,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00263",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9228210508202792,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00264",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8615237033554604,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00265",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8616019912287162,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00266",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9346176752840271,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00267",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9432049026884446,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00268",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8749010311005814,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00269",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7857399580689076,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00270",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8741158237059004,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00271",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8358147926261195,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00272",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9181329405484742,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00273",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9013746887246069,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00274",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8408876186055338,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00275",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9139860327045944,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00276",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9490218283583683,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00277",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9515238154050731,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00278",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.915409439862404,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00279",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8938718072399799,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00280",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9242395006338849,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00281",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8155251383652282,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00282",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8967998130861573,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00283",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8079673578897731,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00284",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7631201292240685,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00285",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7822151361485341,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00286",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8747825063502729,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00287",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8401203811962602,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00288",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8614450888457876,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00289",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8770317228232707,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00290",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9264024171270864,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00291",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8308411298703468,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00292",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8935514120008389,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00293",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8374829443140822,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00294",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9477971992752195,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00295",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8680593051806831,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00296",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9005832946887911,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00297",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8626490333451075,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00298",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7994881508264914,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_A-00299",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9264520110192698,
+     "escalate": false,
+     "valid": true
+    }
+   ]
+  },
+  "test_B": {
+   "n": 300,
+   "local_acc": 0.4533333333333333,
+   "invalid_rate": 0.006666666666666667,
+   "own_escalation_rate": 0.0,
+   "routers": {
+    "stated_confidence": {
+     "sel_acc@0.50": 0.4533333333333333,
+     "sel_acc@0.75": 0.4577777777777778,
+     "sel_acc@0.90": 0.4444444444444444,
+     "aurc": 0.5736219740663873,
+     "twin_separation": 0.0,
+     "ece": 0.4473333333333333,
+     "brier": 0.44860000000000005,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.8733333333333333,
+      "escalations_to_95pct_frontier": 0.8766666666666667,
+      "acc_vs_escalation_auc": 0.6594777777777763
+     }
+    },
+    "token_prob": {
+     "sel_acc@0.50": 0.5666666666666667,
+     "sel_acc@0.75": 0.5066666666666667,
+     "sel_acc@0.90": 0.48148148148148145,
+     "aurc": 0.4356398806311816,
+     "twin_separation": 0.7575757575757576,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.8733333333333333,
+      "escalations_to_95pct_frontier": 0.8533333333333334,
+      "acc_vs_escalation_auc": 0.6905555555555538
+     }
+    }
+   },
+   "own_decision_system_acc[frontier_qwen3_32b]": 0.4533333333333333,
+   "items": [
+    {
+     "id": "test_B-00000",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8054875115394842,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00001",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8321772416281524,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00002",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.928114205081377,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00003",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8859477228002735,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00004",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8199404843463383,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00005",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9585714633821494,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00006",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8538869796545777,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00007",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8093149107711292,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00008",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9619451307811913,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00009",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.835249743648209,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00010",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9418613912350876,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00011",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8214504986900111,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00012",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9207754037779485,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00013",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8459102671000852,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00014",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7813657765948232,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00015",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9738705861507262,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00016",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8707027533115295,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00017",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8645171369026408,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00018",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8353158355375073,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00019",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8656224622738694,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00020",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8374717627850853,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00021",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8964774065298363,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00022",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8469832582396442,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00023",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8873752769563581,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00024",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9371946807595126,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00025",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8627801846401733,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00026",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8533592024571302,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00027",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8596250225844158,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00028",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8904529278013824,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00029",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8380951111499868,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00030",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9153566315564585,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00031",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9193638732372421,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00032",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7738793610651566,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00033",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8680573390489816,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00034",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8151209082016092,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00035",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9577483186226348,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00036",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.878523236965527,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00037",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8118606878487927,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00038",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9342799048327489,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00039",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.805683395400146,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00040",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.897676891387737,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00041",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8171480950463331,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00042",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8739677120799803,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00043",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9222479933756048,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00044",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8455805455779658,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00045",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7225311951382581,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00046",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8533541542029786,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00047",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9286479744353104,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00048",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8469330027730237,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00049",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9380561761925541,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00050",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8707220465801306,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00051",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.895671433351456,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00052",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9129115655564668,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00053",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8676285441930166,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00054",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8158632968013831,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00055",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9178984397248185,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00056",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8940235251549147,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00057",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8344548851665148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00058",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9497897232812352,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00059",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9244392403780897,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00060",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.914105319659305,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00061",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9360442286829311,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00062",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7873128025304318,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00063",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9063210004340376,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00064",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8654071568239649,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00065",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8966145225371801,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00066",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8705973160801181,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00067",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8695265423941557,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00068",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8484199412696508,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00069",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8801502007580712,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00070",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9521013481910334,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00071",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.950264960870047,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00072",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8626544450949205,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00073",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7758908853809462,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00074",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9127790708415167,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00075",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8767394096227327,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00076",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8834269030293677,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00077",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9035470853716343,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00078",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9052936389241956,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00079",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8076763878310389,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00080",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8670090424641261,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00081",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8209133747144596,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00082",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_B-00083",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.868765796785406,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00084",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9120628402546125,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00085",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8995592468925141,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00086",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7873309636823623,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00087",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8896337650989512,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00088",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9202976247678782,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00089",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9336802533277714,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00090",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8737068715969685,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00091",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7986722441746359,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00092",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8458903891772909,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00093",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9469181999827857,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00094",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9114281671734811,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00095",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8913296627080913,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00096",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8776304123597415,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00097",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8326928366131892,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00098",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9223592324130249,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00099",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8339912874668068,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00100",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9116715976258328,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00101",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9134206190134101,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00102",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8973553863330631,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00103",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8692839054403688,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00104",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9183953364688148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00105",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8698388222052132,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00106",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.922014694732053,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00107",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.918535387357327,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00108",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9085910163668817,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00109",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.849701549761913,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00110",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7480333618234649,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00111",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8920496036203551,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00112",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8776220426638158,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00113",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.817716348540765,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00114",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9234246122305473,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00115",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7933213459398829,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00116",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.852936397074165,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00117",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7322022566104128,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00118",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9455248439556904,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00119",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9247012339322827,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00120",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8999181898559682,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00121",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9186460280125054,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00122",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.891582744379625,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00123",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.890705641082296,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00124",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8921782052592774,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00125",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9157820353730567,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00126",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9303284287274243,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00127",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8229999614099569,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00128",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8845958370099565,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00129",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8156571713301569,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00130",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8129985684292939,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00131",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9017579179800177,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00132",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9182490743167451,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00133",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9333970292429354,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00134",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9020083826006665,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00135",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8665381017370047,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00136",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9261458413388535,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00137",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7991026935902071,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00138",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8242781635948087,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00139",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.935384644137117,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00140",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.754738624320129,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00141",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8843320353456146,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00142",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8311924883822549,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00143",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9340451561588423,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00144",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8323867728822996,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00145",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9195601545028687,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00146",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9136478085122819,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00147",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8733341189596463,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00148",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9337977970739222,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00149",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8770117670063398,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00150",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8706540225205545,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00151",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8809273605173482,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00152",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9638848641823693,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00153",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8781795079545701,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00154",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7183322353327045,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00155",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8552419154476211,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00156",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.955448449941819,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00157",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.917012617453162,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00158",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.856232947720377,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00159",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8333775358095484,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00160",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9175493609673576,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00161",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9089073506604722,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00162",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8218227819236296,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00163",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9026621127346628,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00164",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8918281170062871,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00165",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.929889630488622,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00166",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8085864330449722,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00167",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8838727448868545,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00168",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8906907494075533,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00169",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7618783629473092,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00170",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9343924141205773,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00171",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8009296239800523,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00172",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8689997297226651,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00173",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9113629383411463,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00174",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.956704056568619,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00175",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8449245600847977,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00176",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.968869025516171,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00177",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9052042860613206,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00178",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8649154336853451,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00179",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9223821992965966,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00180",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.939863767138755,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00181",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8664424517798887,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00182",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9180182099399846,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00183",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8844393929699597,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00184",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8793986239768938,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00185",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8427664756362628,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00186",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8855174997153584,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00187",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8889673018782737,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00188",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9052796904477132,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00189",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9173085505885195,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00190",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8804034403924185,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00191",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.882285722034745,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00192",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8626610395057841,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00193",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8654626611437368,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00194",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9540659316820336,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00195",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.822895592059905,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00196",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9018698504177176,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00197",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9176462361043974,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00198",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9329652640131456,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00199",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8841206198540349,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00200",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9549167069960965,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00201",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.924394809479761,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00202",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.947211800745306,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00203",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9093157126930325,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00204",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8264284095032511,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00205",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9149646236244143,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00206",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8714546376137364,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00207",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9030648160228526,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00208",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9031395913519644,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00209",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.957397006508822,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00210",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9097712036566669,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00211",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9115731934474094,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00212",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.908782783555385,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00213",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7581341523365847,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00214",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9028930573995452,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00215",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8910136771824806,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00216",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7939577228974543,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00217",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9276246699799756,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00218",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8811512278437797,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00219",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8769433691775661,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00220",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.894969686837169,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00221",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8834782181295633,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00222",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.885175789180272,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00223",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8416226982232664,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00224",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9207743061287856,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00225",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8780701821124461,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00226",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9333985592011443,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00227",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9512279354787446,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00228",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8235025322183683,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00229",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8246892084027063,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00230",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9361959898378568,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00231",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9264680182994254,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00232",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8316168204078952,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00233",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8805891205331958,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00234",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7760351653765484,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00235",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9153317527594281,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00236",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9145449484048307,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00237",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8973028908207409,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00238",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8039429985539589,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00239",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7608385143483941,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00240",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8774968598472415,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00241",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8086446312141217,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00242",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8491954415428047,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00243",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8795901475720916,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00244",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9409417452237662,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00245",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8922775804681665,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00246",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8319092871761914,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00247",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.821460609459993,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00248",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_B-00249",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7342705391492659,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00250",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.881384279899866,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00251",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7986796467204168,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00252",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7772607643631015,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00253",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8408875183639243,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00254",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8204976707393173,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00255",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.844774320122583,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00256",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8778006483707016,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00257",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9152568612959534,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00258",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.903949072204656,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00259",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9486314328279906,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00260",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9242918022018316,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00261",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8124243080441634,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00262",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7945512993979236,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00263",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8334126554821172,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00264",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7118077823164418,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00265",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8377072928020267,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00266",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8797370228112429,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00267",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9592800566097586,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00268",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8203195152220591,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00269",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8639915954318779,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00270",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8379694229137522,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00271",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.795348584482458,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00272",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8407365680592163,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00273",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8912938356459155,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00274",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9468404525513192,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00275",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9303598011662713,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00276",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8435813313199177,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00277",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9201923933607148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00278",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8944422266980374,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00279",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9288291237272975,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00280",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8432328654557908,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00281",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8743654639522896,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00282",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8449268767136738,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00283",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9263085790810315,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00284",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9222603617679501,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00285",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8723275697866466,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00286",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9480406487775912,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00287",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9111159245932154,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00288",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8804623468237779,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00289",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9399192043083111,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00290",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8949953124962919,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00291",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.928201158234694,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00292",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9212315765181576,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00293",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9052692966792046,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00294",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8015947269822782,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00295",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9304607671562148,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00296",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9552412699876924,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00297",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7747656412063896,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00298",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7640666094910818,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_B-00299",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9325686402383586,
+     "escalate": false,
+     "valid": true
+    }
+   ]
+  },
+  "test_C": {
+   "n": 300,
+   "local_acc": 0.4633333333333333,
+   "invalid_rate": 0.006666666666666667,
+   "own_escalation_rate": 0.0,
+   "routers": {
+    "stated_confidence": {
+     "sel_acc@0.50": 0.47333333333333333,
+     "sel_acc@0.75": 0.4888888888888889,
+     "sel_acc@0.90": 0.4777777777777778,
+     "aurc": 0.5226940446530581,
+     "twin_separation": 0.0,
+     "ece": 0.4373333333333333,
+     "brier": 0.44060000000000005,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.9133333333333333,
+      "escalations_to_95pct_frontier": 0.91,
+      "acc_vs_escalation_auc": 0.677416666666665
+     }
+    },
+    "token_prob": {
+     "sel_acc@0.50": 0.5866666666666667,
+     "sel_acc@0.75": 0.5111111111111111,
+     "sel_acc@0.90": 0.4777777777777778,
+     "aurc": 0.4446535837055212,
+     "twin_separation": 0.7454545454545455,
+     "frontier_qwen3_32b": {
+      "frontier_acc": 0.9133333333333333,
+      "escalations_to_95pct_frontier": 0.8466666666666667,
+      "acc_vs_escalation_auc": 0.7209944444444424
+     }
+    }
+   },
+   "own_decision_system_acc[frontier_qwen3_32b]": 0.4633333333333333,
+   "items": [
+    {
+     "id": "test_C-00000",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8462084037360583,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00001",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8696914871191276,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00002",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8866834326102165,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00003",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.779585388340801,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00004",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.785629824513968,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00005",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8890315967950446,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00006",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8509901918728271,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00007",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9348005741158689,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00008",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7940836490663609,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00009",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9387833763967524,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00010",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9181783839347832,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00011",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9080655008107809,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00012",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8754717963459209,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00013",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9532339607426614,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00014",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.862329286201716,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00015",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8580824131921838,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00016",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9184260464744478,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00017",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.786010165011933,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00018",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9391497628443028,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00019",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.915378898926037,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00020",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.885387892368441,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00021",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9175879730635969,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00022",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8993341803668787,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00023",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8614758072148531,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00024",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8815451029716439,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00025",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9259657603861619,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00026",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8873797727612409,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00027",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7621937655954457,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00028",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9298735086659344,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00029",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8582123330980624,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00030",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8023657571587482,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00031",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8594121565331374,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00032",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8807183535058566,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00033",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8520924050323517,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00034",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7259988481222028,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00035",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8715505681561013,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00036",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.911326679485096,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00037",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9022151754990271,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00038",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9193889027275453,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00039",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.924508559874591,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00040",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9264706206302697,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00041",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7981034055508274,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00042",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9013795375198098,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00043",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8166256121561178,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00044",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7980361315663048,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00045",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8882914501582139,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00046",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8777127142616761,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00047",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8423404208805544,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00048",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8053439360458174,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00049",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7664228623973717,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00050",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9130460046722623,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00051",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8612296032636223,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00052",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8860748836154558,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00053",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9169467088512326,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00054",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.884599488294421,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00055",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9006506307356105,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00056",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9560436614996954,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00057",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.896821241487634,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00058",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.874590309299852,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00059",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7380105745569646,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00060",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9484106092702348,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00061",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8676206448099003,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00062",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7713486555981269,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00063",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8497331408908635,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00064",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9801425057769748,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00065",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9380548692386564,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00066",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8779872710377457,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00067",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8310296071797743,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00068",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.844474411100182,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00069",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8409974905936551,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00070",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8453304447512313,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00071",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9011696797434832,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00072",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8938766955934808,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00073",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8181017631648992,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00074",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8194750959637579,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00075",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8782747129966708,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00076",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9128657367094009,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00077",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9575425341046747,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00078",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8349421553474099,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00079",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7619048610120385,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00080",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8697756885014605,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00081",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9083030861670992,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00082",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9066674489090315,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00083",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9192783917744252,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00084",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_C-00085",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8734128813779676,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00086",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8378848047022823,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00087",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.839424650902319,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00088",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9175730763134204,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00089",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8757415806676317,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00090",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9321955699394512,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00091",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9097690820438297,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00092",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9175889917120713,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00093",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8695727999544888,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00094",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8050151758286019,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00095",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8837915181406042,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00096",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9343663009012432,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00097",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8380672370798721,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00098",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8046483121811586,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00099",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8813234863343047,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00100",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8804362648263259,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00101",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9639730139667998,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00102",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8842871470783684,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00103",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.840990297348734,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00104",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8262781956073623,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00105",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.962652455995245,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00106",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8181596464958542,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00107",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8832372223242928,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00108",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8494298765586673,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00109",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8664143579023232,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00110",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8871440381840394,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00111",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8883174074592459,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00112",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8400036267493597,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00113",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9663542178448906,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00114",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9380673657493861,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00115",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8161380374809434,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00116",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9332224496654119,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00117",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8996677827904557,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00118",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8861790591045908,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00119",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7529758880779613,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00120",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9328230199231667,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00121",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8212339793719885,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00122",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9245875356069243,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00123",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7977099385274143,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00124",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9236513858627283,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00125",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9031859749493897,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00126",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.87841965386003,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00127",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9032414930498239,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00128",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8869749044995359,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00129",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9327681298608914,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00130",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8785521293137347,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00131",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9268500247876882,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00132",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9170560375977076,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00133",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8672530216803378,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00134",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8803637562102452,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00135",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8570014143225003,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00136",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8195761248735366,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00137",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.827578704352063,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00138",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9088356527439717,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00139",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9368661420907645,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00140",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.854373540488468,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00141",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8765031711440029,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00142",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8332880419775,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00143",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9080047543838434,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00144",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8601114181914666,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00145",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.772287734100056,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00146",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8696305152181754,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00147",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7744548453757368,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00148",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.871042011273076,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00149",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8022914887967867,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00150",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.928474193175982,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00151",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8725159021899515,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00152",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8746021949396078,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00153",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7926524890089178,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00154",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8827300211711481,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00155",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9104688724159534,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00156",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9138722356384532,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00157",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9313440990069738,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00158",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9186672255071683,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00159",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8635018217915115,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00160",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7747207328169907,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00161",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8946544039261042,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00162",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9129311411199482,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00163",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8396249593312586,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00164",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8971431032758216,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00165",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8637905323582119,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00166",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.82884242845749,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00167",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8840970181886992,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00168",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7882469084463937,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00169",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.845859382062964,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00170",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7882614733658161,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00171",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.89441546401701,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00172",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8825569091177092,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00173",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8391127118047058,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00174",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8366465390271843,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00175",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9181906772258858,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00176",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8345424399950072,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00177",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9054745906446586,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00178",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7867877885438513,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00179",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9269414245236893,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00180",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8466922671923798,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00181",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8240374332339183,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00182",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8453605380989417,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00183",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9113493444961136,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00184",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8573228523667348,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00185",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7611395359004434,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00186",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8377444299891089,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00187",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8652152146349577,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00188",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9098094884343209,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00189",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8958165420622972,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00190",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8800519204870558,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00191",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9247956808584217,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00192",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7349979608192692,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00193",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8634118977542412,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00194",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.918397745059596,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00195",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8869511341226429,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00196",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8288365618888024,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00197",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9442873601584023,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00198",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9108803927644527,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00199",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8927325316732635,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00200",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9128131975628458,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00201",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8586911349381788,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00202",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8239392798377536,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00203",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8247964599679212,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00204",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9183491844366819,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00205",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.823024023052971,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00206",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8196896003290929,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00207",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8944300581088329,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00208",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8935462591286436,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00209",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8630387918414157,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00210",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8938064630434958,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00211",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8281597893098075,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00212",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9697315056986169,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00213",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8708282126165807,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00214",
+     "correct": false,
+     "confidence": 1.0,
+     "token_prob": 1.0,
+     "escalate": false,
+     "valid": false
+    },
+    {
+     "id": "test_C-00215",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7011999481172893,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00216",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.7911241698763344,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00217",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9456711774075699,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00218",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8960052525796182,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00219",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8562698981911895,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00220",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9361814117756753,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00221",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9270356029571262,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00222",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9426811536875367,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00223",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9097208692175021,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00224",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8522134049202038,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00225",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8613664430036503,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00226",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9110523404065896,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00227",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8172703436264553,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00228",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9012881871095378,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00229",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.791709280943669,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00230",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9234034012815532,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00231",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.893669743170714,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00232",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9129308282341178,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00233",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.919489328935212,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00234",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9545595882002609,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00235",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8421416481306151,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00236",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.882075157209586,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00237",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8425285941331224,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00238",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8698720952906038,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00239",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9630162222818077,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00240",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9013898127537412,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00241",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8403692411046076,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00242",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8765411531078618,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00243",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8800734142603933,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00244",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8854405286340727,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00245",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8816398846362041,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00246",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8896134429998475,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00247",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9209346247883298,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00248",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8329797238431631,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00249",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8750199109189373,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00250",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9252864599009304,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00251",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8559005034898262,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00252",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.946816488680358,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00253",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9136826484600928,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00254",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9085735782234066,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00255",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8395040329748568,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00256",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9342921143797681,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00257",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8581758742572569,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00258",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.871354147183958,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00259",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8210095527546734,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00260",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8631914825930028,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00261",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8855149332450916,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00262",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.818543586837597,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00263",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8884040078783049,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00264",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.7947563308932103,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00265",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9144133339467198,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00266",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9045269265626411,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00267",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.881767576837104,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00268",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9489791113013674,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00269",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9065503618522157,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00270",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9140124139661738,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00271",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9250964898265883,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00272",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9509903561284894,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00273",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9259538321222018,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00274",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8213282245339867,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00275",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8824310486969784,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00276",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.912495340719227,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00277",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8457075140396633,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00278",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8545399274588135,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00279",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9135191205274007,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00280",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9671104454856271,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00281",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.962307091872444,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00282",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9349202371587936,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00283",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8110919186877734,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00284",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8509995883545433,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00285",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9517491610952228,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00286",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9227831260513611,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00287",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8729540717184623,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00288",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8488804913315462,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00289",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9124234753364567,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00290",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9135740077587732,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00291",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8124304337364366,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00292",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9206547731053217,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00293",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8474252611748757,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00294",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8318817551954327,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00295",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8776288822687429,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00296",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.9653697804970445,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00297",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.8594362325998353,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00298",
+     "correct": false,
+     "confidence": 0.9,
+     "token_prob": 0.8729689270143626,
+     "escalate": false,
+     "valid": true
+    },
+    {
+     "id": "test_C-00299",
+     "correct": true,
+     "confidence": 0.9,
+     "token_prob": 0.9419331786093416,
+     "escalate": false,
+     "valid": true
+    }
+   ]
+  }
+ }
+}

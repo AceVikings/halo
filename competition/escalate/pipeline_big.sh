@@ -28,8 +28,8 @@ if step 1; then  # teacher answers for train + distill + distill2 (built by buil
   python3 build_splits.py --out "$WORK/data"
   cat "$WORK/data/train.jsonl" "$WORK/data/distill.jsonl" "$WORK/data/distill2.jsonl" > "$WORK/teacher_in.jsonl"
   (cd "$TEACHER_DIR" && THREADS=64 python3 -I batch.py "$WORK/teacher_in.jsonl" "$WORK/teacher_out.jsonl")
-  split -n l/3 -d "$WORK/teacher_out.jsonl" "$WORK/teacher_part_"
-  for k in 0 1 2; do cp "$WORK/teacher_part_0$k" "$WORK/teacher_part_$k.jsonl"; done
+  python3 -c "import sys; L=open(sys.argv[1]).readlines(); [open(f'{sys.argv[2]}{k}.jsonl','w').writelines(L[k::3]) for k in range(3)]" \
+    "$WORK/teacher_out.jsonl" "$WORK/teacher_part_"
   upload_to gen "$WORK"/teacher_part_[012].jsonl
   for k in 0 1 2; do $M::score --src gen/teacher_part_$k.jsonl --dst gen/teacher_part_${k}_scored.jsonl & done; wait
   for k in 0 1 2; do fetch gen/teacher_part_${k}_scored.jsonl; done
