@@ -111,7 +111,7 @@ finetune:
   generated_with: ["modal (vLLM): Qwen/Qwen3-4B-Instruct-2507", "modal (vLLM): Qwen/Qwen3-32B-FP8"]    # models that generated the data, each as "<service>: <model>"
   eval_command: "python competition/escalate/eval.py --model <hf_id> --seeds 0 1 2"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: "https://huggingface.co/datasets/AceVikings/escalate-data (test_A/B/C; copies in competition/escalate/data/)"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
-  post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
+  post: "https://x.com/vikings_ace/status/2132332571887550856"              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
 # ------------------------------------------------------------------------------------------------------------
