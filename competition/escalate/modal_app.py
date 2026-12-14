@@ -201,6 +201,37 @@ def read_file(rel: str, tail: int = 0) -> str:
     return "\n".join(text.splitlines()[-tail:]) if tail else text
 
 
+hub_image = modal.Image.debian_slim(python_version="3.12").pip_install("huggingface_hub>=0.34")
+
+
+@app.function(image=hub_image, volumes={ROOT: volume}, timeout=3600,
+              secrets=[modal.Secret.from_dict({"HF_TOKEN": __import__("os").environ.get("HF_TOKEN", "")})])
+def push_to_hub(ckpt: str, repo_id: str) -> str:
+    """Publish a Halo checkpoint: weights, config with top-level rope_theta, the base model's tokenizer files."""
+    import shutil  # noqa: PLC0415
+
+    from huggingface_hub import HfApi, hf_hub_download  # noqa: PLC0415
+
+    src, out = ROOT / ckpt, Path("/tmp/release")
+    out.mkdir(parents=True, exist_ok=True)
+    for f in ("model.safetensors", "generation_config.json", "chat_template.jinja"):
+        shutil.copy(src / f, out / f)
+    cfg = json.loads((src / "config.json").read_text())
+    rope = cfg.get("rope_parameters") or {}
+    cfg.setdefault("rope_theta", rope.get("rope_theta", 5000000))
+    cfg.setdefault("rope_scaling", None)
+    (out / "config.json").write_text(json.dumps(cfg, indent=2))
+    for f in ("tokenizer.json", "tokenizer_config.json", "vocab.json", "merges.txt"):
+        shutil.copy(hf_hub_download(BASE_MODEL, f), out / f)
+    commit = HfApi().upload_folder(repo_id=repo_id, folder_path=str(out), commit_message=f"Weights from {ckpt}")
+    return str(commit)
+
+
+@app.local_entrypoint()
+def publish(ckpt: str, repo_id: str) -> None:
+    print(push_to_hub.remote(ckpt, repo_id))
+
+
 @app.local_entrypoint()
 def upload(local_dir: str, prefix: str = "data") -> None:
     files = {f"{prefix}/{p.name}": p.read_text() for p in Path(local_dir).iterdir() if p.is_file()}
