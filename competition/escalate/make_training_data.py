@@ -120,9 +120,14 @@ def frontier_accuracy(scored_frontier: list[dict], split_prefix: str = "dev") ->
     return {d: hits[d] / totals[d] for d in totals}
 
 
-def build_grpo(scored: list[dict], cost: float) -> list[dict]:
+def build_grpo(scored: list[dict], cost: float, drop_invalid: bool = False) -> list[dict]:
     out = []
     for row in scored:
+        keep = [i for i, p in enumerate(row["parsed"]) if p is not None or not drop_invalid]
+        row = {**row, "parsed": [row["parsed"][i] for i in keep], "correct": [row["correct"][i] for i in keep],
+               "completions": [row["completions"][i] for i in keep]}
+        if len(keep) < 2:
+            continue
         rewards = [reward(p, c, cost) for p, c in zip(row["parsed"], row["correct"], strict=True)]
         if max(rewards) == min(rewards):
             continue  # a tied group carries no advantage
@@ -147,6 +152,8 @@ def main() -> None:
     ap.add_argument("--teacher", type=Path, help="scored teacher answers (needed for distill)")
     ap.add_argument("--critiques", type=Path, help="teacher self-checks per item (needed for selfknow)")
     ap.add_argument("--cost", type=float, default=ESCALATION_COST)
+    ap.add_argument("--drop-invalid", action="store_true",
+                    help="grpo: leave unparseable completions out of each group (their negative updates broke the format)")
     ap.add_argument("--out", required=True, type=Path)
     args = ap.parse_args()
     scored = _rows(args.scored)
@@ -163,7 +170,7 @@ def main() -> None:
         esc = sum('"escalate"' in r["messages"][1]["content"] for r in rows)
         print(f"selfknow rows={len(rows)} escalate_targets={esc} ({esc / max(1, len(rows)):.1%})")
     else:
-        rows = build_grpo(scored, args.cost)
+        rows = build_grpo(scored, args.cost, args.drop_invalid)
         print(f"grpo groups kept={len(rows)} of {len(scored)}")
     _write(args.out, rows)
 

@@ -1,0 +1,25 @@
+# Escalate-4B offline GRPO v4: valid-format completions only, k3 KL 0.05 to the SFT model.
+model_name_or_path: /mnt/esc/checkpoints/selfknow_v3/checkpoint-366
+dataset:
+- /mnt/esc/data/grpo_groups_v4.jsonl
+advantage_method: z_norm
+loss_type: grpo
+kl_beta: 0.05
+max_prompt_length: 768
+max_completion_length: 768
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 4
+num_train_epochs: 1.0
+learning_rate: 1.0e-06
+lr_scheduler_type: cosine
+warmup_steps: 5
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+output_dir: /mnt/esc/checkpoints/grpo_v4
+save_strategy: epoch
+save_only_model: true
+save_total_limit: 1
+logging_steps: 5
+report_to: none
+seed: 42
